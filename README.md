@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0231-power-of-two) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Bit Manipulation
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -52,5 +54,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
