@@ -10,7 +10,8 @@ char maxocu(string s){ //let s = "test"
     for(int i = 0 ; i<s.length() ; i++){
         int index =  s[i] -'a';
         arr[index]++;
-    }
+    } 
+    
 
     //ab maximum dekh rhe konsa hai
 
