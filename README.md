@@ -66,4 +66,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0443-string-compression) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
