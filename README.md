@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0567-permutation-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Sorting
 |  |
@@ -60,15 +61,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0567-permutation-in-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Stack
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
