@@ -14,31 +14,32 @@ public:
         int endingcol = columns-1;
         while(count<totalelements){
             //starting row print karo
-            for(int index=startingcol ; index <= endingcol&&count<totalelements ; index++){
+            for(int index=startingcol ; count<totalelements && index <= endingcol ; index++){
                 ans.push_back(matrix[startingrow][index]);
                 count++;
             }
-             
+            startingrow++;
             //ending column print karo
-            for(int index = startingrow+1 ; index<=endingrow&&count<totalelements;index++){
+            for(int index = startingrow ; count<totalelements && index<=endingrow;index++){
                 ans.push_back(matrix[index][endingcol]);
                 count++;
             }
+            endingcol--;
 
             //ending row print karo
-            for(int index = endingcol-1;index>=startingcol&&count<totalelements ; index--){
+            for(int index = endingcol;count<totalelements && index>=startingcol ; index--){
                 ans.push_back(matrix[endingrow][index]);
                 count++;
             }
-            //starting row print karo
-            for(int index = endingrow-1 ; index>startingrow&&count<totalelements;index--){
+
+            endingrow--;
+            //starting column print karo
+            for(int index = endingrow ; count<totalelements && index>=startingrow;index--){
                 ans.push_back(matrix[index][startingcol]);
                 count++;
             }
-            startingrow++;
-            endingcol--;
-            endingrow--;
             startingcol++;
+            
 
         }
         return ans;
