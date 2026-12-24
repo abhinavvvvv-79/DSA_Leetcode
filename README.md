@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0231-power-of-two) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0231-power-of-two) |
 ## Divide and Conquer
 |  |
