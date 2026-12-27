@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Array
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0567-permutation-in-string](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -57,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Binary Search
 |  |
@@ -129,4 +133,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
